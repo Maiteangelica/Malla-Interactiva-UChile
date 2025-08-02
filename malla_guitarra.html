@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Malla Académica - Interpretación Musical en Guitarra</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff0f5;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #8b1c3c;
+    }
+    .contenedor {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+    }
+    .anio {
+      width: 19%;
+      background-color: #ffe6f0;
+      border-radius: 10px;
+      padding: 10px;
+      box-sizing: border-box;
+      margin: 0.5%;
+    }
+    .anio h2 {
+      text-align: center;
+      color: #8b1c3c;
+      font-size: 1em;
+      margin-bottom: 8px;
+    }
+    .semestres {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 0.9em;
+      color: #a52a2a;
+      margin-bottom: 5px;
+    }
+    .bloques-anuales {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bloques-semestrales {
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+      margin-top: 8px;
+    }
+    .columna {
+      width: 49%;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bloque {
+      background-color: #ffd6e0;
+      border: 2px solid #cc3366;
+      padding: 6px;
+      border-radius: 6px;
+      text-align: center;
+      font-size: 0.75em;
+      word-wrap: break-word;
+      cursor: pointer;
+    }
+    .semestral {
+      background-color: #ffe9f0;
+      border: 1px solid #cc6699;
+    }
+    .bloque.tachado {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+  </style>
+  <script>
+    function toggleTachado(el) {
+      el.classList.toggle("tachado");
+    }
+  </script>
+</head>
+<body>
+  <h1>Malla Académica - Interpretación Musical en Guitarra</h1>
+  <div class="contenedor">
+
+    <!-- PRIMER AÑO -->
+    <div class="anio">
+      <h2>Primer Año</h2>
+      <div class="semestres"><span>1° Sem</span><span>2° Sem</span></div>
+      <div class="bloques-anuales">
+        <div class="bloque" onclick="toggleTachado(this)">HISTORIA DE LA MÚSICA</div>
+        <div class="bloque" onclick="toggleTachado(this)">ARMONÍA I</div>
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTO PRINCIPAL I</div>
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTOS ANTIGUOS</div>
+      </div>
+      <div class="bloques-semestrales">
+        <div class="columna">
+          <div class="bloque semestral" onclick="toggleTachado(this)">INGLÉS I</div>
+          <div class="bloque semestral" onclick="toggleTachado(this)">CFBT HISTORIA DEL ARTE</div>
+        </div>
+        <div class="columna">
+          <div class="bloque semestral" onclick="toggleTachado(this)">INGLÉS II</div>
+          <div class="bloque semestral" onclick="toggleTachado(this)">CFBT ESTÉTICA</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEGUNDO AÑO -->
+    <div class="anio">
+      <h2>Segundo Año</h2>
+      <div class="semestres"><span>1° Sem</span><span>2° Sem</span></div>
+      <div class="bloques-anuales">
+        <div class="bloque" onclick="toggleTachado(this)">SEMINARIO HISTORIA</div>
+        <div class="bloque" onclick="toggleTachado(this)">TALLER ANÁLISIS</div>
+        <div class="bloque" onclick="toggleTachado(this)">ARMONÍA II</div>
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTO PRINCIPAL II</div>
+        <div class="bloque" onclick="toggleTachado(this)">SEMINARIO ANÁLISIS</div>
+      </div>
+      <div class="bloques-semestrales">
+        <div class="columna">
+          <div class="bloque semestral" onclick="toggleTachado(this)">INGLÉS III</div>
+          <div class="bloque semestral" onclick="toggleTachado(this)">CFG</div>
+        </div>
+        <div class="columna">
+          <div class="bloque semestral" onclick="toggleTachado(this)">INGLÉS IV</div>
+          <div class="bloque semestral" onclick="toggleTachado(this)">CFG</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TERCER AÑO -->
+    <div class="anio">
+      <h2>Tercer Año</h2>
+      <div class="semestres"><span>1° Sem</span><span>2° Sem</span></div>
+      <div class="bloques-anuales">
+        <div class="bloque" onclick="toggleTachado(this)">FORMACIÓN DE MÚSICOS I</div>
+        <div class="bloque" onclick="toggleTachado(this)">TALLER ADAPTACIONES MUSICALES</div>
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTO PRINCIPAL III</div>
+        <div class="bloque" onclick="toggleTachado(this)">MÚSICA DE CÁMARA I</div>
+        <div class="bloque" onclick="toggleTachado(this)">CONTRAPUNTO</div>
+      </div>
+      <div class="bloques-semestrales">
+        <div class="columna">
+          <div class="bloque semestral" onclick="toggleTachado(this)">TALLER TRANSVERSAL</div>
+        </div>
+        <div class="columna">
+          <div class="bloque semestral" style="font-size: 0.70em;" onclick="toggleTachado(this)">ELECTIVO ESPECIALIZADO I</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CUARTO AÑO -->
+    <div class="anio">
+      <h2>Cuarto Año</h2>
+      <div class="semestres"><span>1° Sem</span><span>2° Sem</span></div>
+      <div class="bloques-anuales">
+        <div class="bloque" onclick="toggleTachado(this)">FORMACIÓN DE MÚSICOS II</div>
+        <div class="bloque" onclick="toggleTachado(this)">PROYECTO MÚSICA Y GESTIÓN</div>
+        <div class="bloque" onclick="toggleTachado(this)">GUÍA DE CONJUNTOS</div>
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTO PRINCIPAL IV</div>
+        <div class="bloque" onclick="toggleTachado(this)">MÚSICA DE CÁMARA II</div>
+      </div>
+      <div class="bloques-semestrales">
+        <div class="columna">
+          <div class="bloque semestral" style="font-size: 0.70em;" onclick="toggleTachado(this)">ELECTIVO ESPECIALIZADO II</div>
+        </div>
+        <div class="columna">
+          <div class="bloque semestral" style="font-size: 0.70em;" onclick="toggleTachado(this)">ELECTIVO ESPECIALIZADO III</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUINTO AÑO -->
+    <div class="anio">
+      <h2>Quinto Año</h2>
+      <div class="semestres"><span>1° Sem</span><span>2° Sem</span></div>
+      <div class="bloques-anuales">
+        <div class="bloque" onclick="toggleTachado(this)">INSTRUMENTO PRINCIPAL V</div>
+        <div class="bloque" onclick="toggleTachado(this)">MÚSICA DE CÁMARA III</div>
+        <div class="bloque" onclick="toggleTachado(this)">PRÁCTICA PROFESIONAL</div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
+
+
